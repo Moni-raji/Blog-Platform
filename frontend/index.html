@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Blog Platform</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1>Blog Platform</h1>
+            <div id="auth">
+                <input id="username" placeholder="Username">
+                <button onclick="login()">Login / Register</button>
+            </div>
+            <div id="editor" style="display:none">
+                <input id="title" placeholder="Blog Title">
+                <textarea id="content" placeholder="Write your post..."></textarea>
+                <button onclick="addPost()">Publish</button>
+            </div>
+            <div id="posts"></div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
